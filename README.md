@@ -49,7 +49,7 @@ streamlit run Website_UI.py
 ## How to run
 
 ```bash
-pip install -r requirments.txt
+pip install -r requirements.txt
 jupyter notebook program.ipynb
 ```
 
@@ -67,5 +67,6 @@ Run the notebook cells top to bottom to retrain the model and regenerate the
 - `Dataset.csv` — FakeNewsNet headlines used for training
 - `fake_news_model.sav` — trained logistic regression model
 - `vectorizer.sav` — fitted TF-IDF vectorizer
-- `requirments.txt` — Python dependencies
+- `requirements.txt` — Python dependencies
 - `Video how model work.mp4` — walkthrough video of the model
+
