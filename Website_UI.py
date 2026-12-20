@@ -84,5 +84,6 @@ if st.button("Predict"):
                     if prediction[0] in classes:
                         confidence = probabilities[classes.index(prediction[0])]
                         st.caption(f"Model confidence: {confidence:.1%}")
-            except Exception as e:
-                st.error(f"An error occurred: {e}")
+            except Exception:
+                st.error("Prediction failed. Please try a different news title.")
+
