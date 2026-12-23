@@ -64,6 +64,10 @@ if st.button("Predict"):
     cleaned_title = news_title.strip()
     if cleaned_title == "":
         st.warning("⚠️ Please enter a news title before predicting.")
+    elif len(cleaned_title.split()) < 3:
+        # The model was trained on full headlines, so one or two
+        # words give it almost nothing to judge.
+        st.warning("⚠️ Please enter a full news headline (at least three words).")
     else:
         with st.spinner("Predicting..."):
             try:
