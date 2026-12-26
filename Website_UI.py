@@ -57,7 +57,12 @@ news_title = st.text_area(
     "Enter News Title",
     height=150,
     placeholder="Paste a news headline here...",
+    # The model was trained on headlines, not full articles, so keep
+    # the input headline-sized instead of accepting a pasted article.
+    max_chars=500,
 )
+word_count = len(news_title.split())
+st.caption(f"{word_count} word{'s' if word_count != 1 else ''} entered. Headlines work best — the model was trained on news titles, not full articles.")
 
 # --- Predict Button ---
 if st.button("Predict"):
