@@ -69,6 +69,9 @@ if st.button("Predict"):
     cleaned_title = news_title.strip()
     if cleaned_title == "":
         st.warning("⚠️ Please enter a news title before predicting.")
+    elif not any(character.isalpha() for character in cleaned_title):
+        # Numbers or symbols alone contain no headline text to judge.
+        st.warning("⚠️ Please enter a news headline using words, not only numbers or symbols.")
     elif len(cleaned_title.split()) < 3:
         # The model was trained on full headlines, so one or two
         # words give it almost nothing to judge.
