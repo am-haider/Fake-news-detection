@@ -34,8 +34,10 @@ model and vectorizer.
 ## Limitations
 
 - Headlines only: satire, clickbait and out-of-context real headlines
-  are easy to misclassify, which is why the app asks for a full headline
-  (at least three words) before predicting.
+  are easy to misclassify. The app therefore only predicts on
+  headline-sized input: at least three words, no more than 500
+  characters, and containing letters — numbers or symbols alone are
+  rejected instead of being judged.
 - No handling of topics or writing styles absent from the training data;
   expect weaker performance on newer events and different outlets.
 - The displayed confidence is the model's predicted probability, which
