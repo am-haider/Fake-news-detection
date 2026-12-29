@@ -42,6 +42,10 @@ st.sidebar.info(
     This Fake News Detection app predicts whether a news title is **Real** or **Fake**.
 
     - Built with Python, Streamlit, and Machine Learning
+
+    Enter one full news headline (at least three words, up to 500
+    characters). The model was trained on headlines, so a full article
+    or a single word will not give a reliable result.
     """
 )
 
