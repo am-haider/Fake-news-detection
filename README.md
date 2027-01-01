@@ -68,5 +68,6 @@ Run the notebook cells top to bottom to retrain the model and regenerate the
 - `fake_news_model.sav` — trained logistic regression model
 - `vectorizer.sav` — fitted TF-IDF vectorizer
 - `requirements.txt` — Python dependencies
+- [`MODEL_CARD.md`](MODEL_CARD.md) — model details, results and limitations
 - `Video how model work.mp4` — walkthrough video of the model
 
